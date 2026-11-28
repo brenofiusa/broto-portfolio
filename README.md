@@ -62,6 +62,6 @@ Captura da Home em 22/11/2026, com Broto Chef e perfil fictício preparado por t
 
 Não inclui código comercial, credenciais, prompts internos, configuração produtiva, dados de clientes ou histórico Git original. Não há concessão de licença de código aberto para o produto. Exemplos genéricos de código foram omitidos por não comprovarem uma funcionalidade do produto.
 
-[Breno Fiusa Lopes](https://github.com/brenofiusa123) · [LinkedIn](https://www.linkedin.com/in/breno-fiusa-lopes-1513762bb/)
+[Breno Fiusa Lopes](https://github.com/brenofiusa) · [LinkedIn](https://www.linkedin.com/in/brenofiusa/)
 
-[Estudo de caso interativo](https://brenofiusa123.github.io/cases/broto.html)
+[Estudo de caso interativo](https://brenofiusa.github.io/cases/broto.html)

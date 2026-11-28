@@ -62,6 +62,6 @@ Home captured on 22 November 2026, with Broto Chef and a fictional automated-tes
 
 No commercial source code, credentials, internal prompts, production configuration, customer data or original Git history is included. No open-source license is granted for the commercial product. Small generic code samples were omitted because they would not prove a product feature.
 
-[Breno Fiusa Lopes](https://github.com/brenofiusa123) · [LinkedIn](https://www.linkedin.com/in/breno-fiusa-lopes-1513762bb/)
+[Breno Fiusa Lopes](https://github.com/brenofiusa) · [LinkedIn](https://www.linkedin.com/in/brenofiusa/)
 
-[Interactive case study](https://brenofiusa123.github.io/en/cases/broto.html)
+[Interactive case study](https://brenofiusa.github.io/en/cases/broto.html)
